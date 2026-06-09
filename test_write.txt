@@ -1,0 +1,2 @@
+Hello, this is a test file created by the Write tool.
+这是一个用于测试 write 工具的文件。
